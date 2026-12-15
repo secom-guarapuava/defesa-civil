@@ -13,17 +13,17 @@
    "ok": false,
    "url": "https://www.simepar.br/simepar/forecast_by_counties/4109401",
    "erro": "403 Client Error: Forbidden for url: https://www.simepar.br/simepar/forecast_by_counties/4109401",
-   "em": "2026-12-14T20:14-03:00"
+   "em": "2026-12-15T13:57-03:00"
   },
   "openmeteo": {
-   "ok": true,
-   "url": "https://open-meteo.com/",
-   "em": "2026-12-14T20:14-03:00"
+   "ok": false,
+   "erro": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-25.3902&longitude=-51.4623&timezone=America%2FSao_Paulo&forecast_days=8&past_days=1&wind_speed_unit=kmh&cu",
+   "em": "2026-12-15T13:57-03:00"
   },
   "inmet": {
    "ok": true,
    "url": "https://alertas2.inmet.gov.br/",
-   "em": "2026-12-14T20:14-03:00"
+   "em": "2026-12-15T13:57-03:00"
   }
  },
  "atual": {
@@ -848,40 +848,6 @@
  ],
  "avisos_inmet": [
   {
-   "id": "56703",
-   "evento": "Tempestade",
-   "severidade": "Perigo Potencial",
-   "nivel": "moderado",
-   "inicio": "2026-12-14T09:24-03:00",
-   "fim": "2026-12-14T23:59-03:00",
-   "riscos": [
-    "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
-   ],
-   "instrucoes": [
-    "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
-    "Evite usar aparelhos eletrônicos ligados à tomada. ",
-    "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
-   ],
-   "link": "https://alertas2.inmet.gov.br/56703"
-  },
-  {
-   "id": "56705",
-   "evento": "Tempestade",
-   "severidade": "Perigo",
-   "nivel": "alto",
-   "inicio": "2026-12-14T09:46-03:00",
-   "fim": "2026-12-14T23:59-03:00",
-   "riscos": [
-    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos."
-   ],
-   "instrucoes": [
-    "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
-    "Se possível, desligue aparelhos elétricos e quadro geral de energia. ",
-    "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
-   ],
-   "link": "https://alertas2.inmet.gov.br/56705"
-  },
-  {
    "id": "56707",
    "evento": "Tempestade",
    "severidade": "Perigo Potencial",
@@ -899,11 +865,11 @@
    "link": "https://alertas2.inmet.gov.br/56707"
   },
   {
-   "id": "56708",
+   "id": "56712",
    "evento": "Tempestade",
    "severidade": "Perigo",
    "nivel": "alto",
-   "inicio": "2026-12-15T00:00-03:00",
+   "inicio": "2026-12-15T08:45-03:00",
    "fim": "2026-12-15T23:59-03:00",
    "riscos": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos."
@@ -913,7 +879,41 @@
     "Se possível, desligue aparelhos elétricos e quadro geral de energia. ",
     "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
    ],
-   "link": "https://alertas2.inmet.gov.br/56708"
+   "link": "https://alertas2.inmet.gov.br/56712"
+  },
+  {
+   "id": "56720",
+   "evento": "Tempestade",
+   "severidade": "Perigo Potencial",
+   "nivel": "moderado",
+   "inicio": "2026-12-18T00:00-03:00",
+   "fim": "2026-12-18T23:59-03:00",
+   "riscos": [
+    "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+   ],
+   "instrucoes": [
+    "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
+    "Evite usar aparelhos eletrônicos ligados à tomada. ",
+    "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
+   ],
+   "link": "https://alertas2.inmet.gov.br/56720"
+  },
+  {
+   "id": "56721",
+   "evento": "Tempestade",
+   "severidade": "Perigo Potencial",
+   "nivel": "moderado",
+   "inicio": "2026-12-19T00:00-03:00",
+   "fim": "2026-12-19T23:59-03:00",
+   "riscos": [
+    "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+   ],
+   "instrucoes": [
+    "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
+    "Evite usar aparelhos eletrônicos ligados à tomada. ",
+    "Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193)."
+   ],
+   "link": "https://alertas2.inmet.gov.br/56721"
   }
  ]
 }
